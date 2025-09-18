@@ -1,0 +1,21 @@
+{
+  "name": "lazizfinance",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.4"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "packageManager": "npm@10.2.4",
+  "dependencies": {
+    "@holoyan/adonisjs-activitylog": "^0.2.4",
+    "@japa/api-client": "^3.1.0"
+  }
+}
